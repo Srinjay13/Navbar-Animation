@@ -1,0 +1,72 @@
+/* Reset default spacing and set base font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: aeonik; /* Make sure 'aeonik' is loaded via @font-face or CDN */
+}
+
+/* Full viewport coverage */
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+/* Prevent horizontal scroll from accidental overflow */
+body {
+  overflow-x: hidden;
+}
+#main {
+  height: 100%;
+  width: 100%;
+  background-image: url(https://images.pexels.com/photos/531767/pexels-photo-531767.jpeg);
+  background-size: cover;       /* Image should cover entire container */
+  background-position: center;  /* Center the image nicely */
+}
+
+#nav {
+  display: flex;                /* Arrange items in a row */
+  align-items: center;          /* Vertically center items */
+  justify-content: space-between; /* Push items to far left and right */
+  padding: 40px 50px;           /* Add spacing around nav */
+  color: #fff;                  /* White text for contrast */
+}
+#nav h2 {
+  font-size: 30px; /* Brand name size */
+}
+
+#nav i {
+  font-size: 30px;       /* Icon size */
+  font-weight: 800;      /* Bold icon */
+  cursor: pointer;       /* Pointer cursor on hover */
+}
+
+#full {
+  height: 100%;
+  width: 40%;
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.362); /* Semi-transparent white */
+  top: 0;
+  right: -40%; /* Initially hidden off-screen */
+  backdrop-filter: blur(12px); /* Frosted glass effect */
+  padding: 150px 60px; /* Space around menu items */
+}
+
+#full h4 {
+    font-size: 50px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#full i {
+    position: absolute;
+    top: 5%;
+    right: 10%;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    font-weight: 600;
+    font-size: 25px;
+    cursor: pointer;
+}
